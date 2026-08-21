@@ -1,0 +1,10 @@
+name: python-37
+
+on: workflow_dispatch
+
+jobs:
+  sync:
+    uses: ./.github/workflows/sync.yml
+    with:
+      version: "3.7"
+    secrets: inherit
